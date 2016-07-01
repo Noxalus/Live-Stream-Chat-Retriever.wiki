@@ -41,7 +41,7 @@ To get messages from different chat services, you need to enter your personal in
 
 ## Youtube Gaming
 
-Setup the Youtube Gaming part of the configuration file is the most difficult part because you can't access to the chat messages using the officiel [Youtube Data API](https://developers.google.com/youtube/v3/) without be connected using the OAuth 2.0 authentification protocol. This also means that it needs at least one user interaction before to begin to retrieve Youtube Gaming chat messages.
+Setup the Youtube Gaming section of the configuration file is the most difficult part because you can't access to the chat messages using the officiel [Youtube Data API](https://developers.google.com/youtube/v3/) without be connected using the OAuth 2.0 authentification protocol. This also means that it needs at least one user interaction before to begin to retrieve Youtube Gaming chat messages.
 
 Here is the needed data for Youtube part of the configuration file:
 
